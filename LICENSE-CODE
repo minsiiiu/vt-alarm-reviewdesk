@@ -1,0 +1,30 @@
+MIT License
+
+Copyright (c) 2026 손현빈 · 홍성우 · 조민수
+(Konyang University, Department of Medical IT Engineering)
+
+Scope: this license applies to the source code in this repository
+(*.py, *.ps1, *.js, *.mjs, *.html, *.css, *.ipynb and the workflow/config files
+under .github/, vt-migration/, demo/run_demo.py, tests/).
+It does NOT apply to documentation, figures, model weights or data:
+- docs/, assets/, README*, CHANGELOG.md and other prose/figures: CC BY-SA 4.0 (see LICENSE)
+- demo/model/ (trained weights) and demo/vtac_sample/ (VTaC 1.1 files):
+  CC BY-SA 4.0, derived from VTaC 1.1 (see demo/README.md)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
